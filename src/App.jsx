@@ -8,6 +8,7 @@ import Education from "./components/Education";
 import Projects from "./components/Projects";
 import Skills from "./components/Skills";
 import Divider from "@mui/material/Divider";
+import Footer from "./components/Footer";
 
 function App() {
   const [darkMode, setDarkMode] = useState(false);
@@ -26,6 +27,7 @@ function App() {
       <Skills />
       <Divider />
       <Projects />
+      <Footer />
     </ThemeProvider>
   );
 }
